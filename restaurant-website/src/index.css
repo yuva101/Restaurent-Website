@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===============================
+   HOME PAGE SLIDER – FIXED
+   =============================== */
+
+.home-slider-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.home-slider-track {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  gap: 24px;
+  padding: 0 56px;
+  scroll-behavior: smooth;
+}
+
+.home-slider-track::-webkit-scrollbar {
+  display: none;
+}
+
+.home-slide-item {
+  flex: 0 0 auto !important;
+  min-width: 140px;
+  max-width: 180px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.home-slide-img {
+  width: 120px !important;
+  height: 120px !important;
+  border-radius: 9999px;
+  object-fit: cover;
+  margin: 0 auto;
+  display: block;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .home-slide-img {
+    width: 96px !important;
+    height: 96px !important;
+  }
+}
+/* Hide horizontal scrollbar but keep scrolling */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+body {
+  overflow-x: hidden;
+}
